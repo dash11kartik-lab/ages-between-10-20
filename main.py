@@ -1,13 +1,15 @@
 agechecker=int(input("enter your age: "))
-if agechecker < 10:
-    print("your age is below 10")
-elif agechecker==10:
-    print("your age is 10")
-elif agechecker < 20:
-    print("your age is between 10-20")
-elif agechecker==20:
-    print("your age is 20")
+if agechecker < 0:
+    print("age cannot be a negative number")
 else:
-    print("your age is above 20")
+    if agechecker >= 10:
+        if agechecker <= 20:
+            print("the age is between 10-20 years")
+        else:
+            print("the age is greater than 20")
+    else:
+        print("the age is less than 10-20")
 
 
+
+    
